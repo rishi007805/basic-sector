@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors – Combined Example</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header id="main-header" class="site-header">
+    <h1>My Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#" class="nav-link">Home</a></li>
+        <li><a href="#" class="nav-link">Projects</a></li>
+        <li><a href="#" class="nav-link active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <p class="highlight">This is a highlighted paragraph using a basic class selector.</p>
+
+  <div>
+    <p>This paragraph is inside a div (descendant selector).</p>
+  </div>
+
+  <section class="card" data-category="web">
+    <h2>Project A</h2>
+    <p>This is a <span class="keyword">responsive</span> web design project.</p>
+  </section>
+
+  <section class="card" data-category="mobile">
+    <h2>Project B</h2>
+    <p>This is a <span class="keyword">mobile</span> app UI design project.</p>
+  </section>
+
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+
+</body>
+</html>
